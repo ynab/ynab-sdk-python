@@ -75,6 +75,7 @@ with ynab.ApiClient(configuration) as api_client:
 | &nbsp;                       | [**get_payee_locations**](docs/PayeeLocationsApi.md#get_payee_locations)                                | Get all payee locations                              |
 | &nbsp;                       | [**get_payee_locations_by_payee**](docs/PayeeLocationsApi.md#get_payee_locations_by_payee)              | Get all locations for a payee                        |
 | **PayeesApi**                | [**create_payee**](docs/PayeesApi.md#create_payee)                                                      | Create a payee                                       |
+| &nbsp;                       | [**delete_payee**](docs/PayeesApi.md#delete_payee)                                                      | Delete a payee                                       |
 | &nbsp;                       | [**get_payee_by_id**](docs/PayeesApi.md#get_payee_by_id)                                                | Get a payee                                          |
 | &nbsp;                       | [**get_payees**](docs/PayeesApi.md#get_payees)                                                          | Get all payees                                       |
 | &nbsp;                       | [**update_payee**](docs/PayeesApi.md#update_payee)                                                      | Update a payee                                       |
