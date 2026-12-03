@@ -1,7 +1,7 @@
 [tool.poetry]
 name = "ynab"
-version = "5.0.0"
-description = "Official Python client for the YNAB API. API documentation available at https://api.ynab.com. Generated from server specification version 1.88.0"
+version = "6.0.0"
+description = "Official Python client for the YNAB API. API documentation available at https://api.ynab.com. Generated from server specification version 1.95.0"
 authors = ["YNAB"]
 license = "Apache-2.0"
 readme = "README.md"
