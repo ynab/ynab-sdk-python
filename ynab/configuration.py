@@ -505,7 +505,7 @@ class Configuration:
                "OS: {env}\n"\
                "Python Version: {pyversion}\n"\
                "Version of the API: 1.95.0\n"\
-               "SDK Package Version: 5.1.0".\
+               "SDK Package Version: 6.0.0".\
                format(env=sys.platform, pyversion=sys.version)
 
     def get_host_settings(self) -> List[HostSetting]:
