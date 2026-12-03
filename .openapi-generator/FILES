@@ -54,6 +54,7 @@ docs/PatchMonthCategoryWrapper.md
 docs/PatchPayeeWrapper.md
 docs/PatchTransactionsWrapper.md
 docs/Payee.md
+docs/PayeeCategorization.md
 docs/PayeeLocation.md
 docs/PayeeLocationResponse.md
 docs/PayeeLocationResponseData.md
@@ -135,6 +136,7 @@ pyproject.toml
 requirements.txt
 test-requirements.txt
 test/__init__.py
+test/test_payee_categorization.py
 tox.ini
 ynab/__init__.py
 ynab/api/__init__.py
@@ -204,6 +206,7 @@ ynab/models/patch_month_category_wrapper.py
 ynab/models/patch_payee_wrapper.py
 ynab/models/patch_transactions_wrapper.py
 ynab/models/payee.py
+ynab/models/payee_categorization.py
 ynab/models/payee_location.py
 ynab/models/payee_location_response.py
 ynab/models/payee_location_response_data.py
